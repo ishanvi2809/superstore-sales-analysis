@@ -59,10 +59,6 @@ Delivery duration is calculated from order and ship dates. Negative durations an
 2. Open the file in Microsoft Power BI Desktop.
 3. Navigate between the report pages and interact with the regional filters to explore the data.
 
-## Dataset Attribution
-
-Add the original dataset source or the relevant tutorial link here before publishing the final project documentation. Dataset redistribution terms should be checked before sharing the raw data.
-
 ## Disclaimer
 
 This project is intended for learning and portfolio demonstration. Forecast reliability depends on the underlying data and forecasting method; the forecast should not be interpreted as a guarantee of future sales.
